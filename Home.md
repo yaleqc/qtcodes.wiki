@@ -1,1 +1,1 @@
-Welcome to the qtcodes wiki!
+Welcome to the qtcodes wiki! (Coming soon!)
