@@ -1,3 +1,3 @@
 # qtcodes wiki
 
-[Documentation](index.html)
+<iframe src="index.html"></iframe>
